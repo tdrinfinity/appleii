@@ -1,0 +1,19 @@
+{
+	"name": "Apple II Dev",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+	"customizations": {
+		"vscode": {
+			"settings": {
+				"terminal.integrated.defaultProfile.linux": "bash"
+			},
+			"extensions": [
+				"ms-vscode.cpptools",
+				"jeff-hykin.better-cpp-syntax"
+			]
+		}
+	},
+	// "postCreateCommand": "make", // optional: auto-build after container starts
+	"remoteUser": "root"
+}
