@@ -10,6 +10,7 @@ RUN apt-get update && apt-get install -y \
     python3-pip \
     wget \
     make \
+    bsdmainutils \
     && apt-get clean && rm -rf /var/lib/apt/lists/*
 
 # Build cc65 and make it globally available
