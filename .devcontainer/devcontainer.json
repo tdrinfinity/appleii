@@ -9,9 +9,8 @@
 				"terminal.integrated.defaultProfile.linux": "bash"
 			},
 			"extensions": [
-				"ms-vscode.cpptools",
-				"jeff-hykin.better-cpp-syntax",
-				"ms-vscode.hexeditor"
+				"ms-vscode.hexeditor",
+				"EngineDesigns.retroassembler"
 			]
 		}
 	},
